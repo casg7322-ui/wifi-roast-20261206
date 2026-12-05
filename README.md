@@ -1,6 +1,8 @@
 # Negotiating a Treaty — One Line, No Mercy: Roast Your Wi-Fi
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![rank](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/casg7322-ui/wifi-roast-20261206/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/leaderboard)
+[![reward](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/casg7322-ui/wifi-roast-20261206/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
 
 > My Wi-Fi plays every ad in flawless 4K, then buffers the video I actually clicked like it's negotiating a treaty.
 
