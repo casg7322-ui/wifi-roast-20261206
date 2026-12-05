@@ -19,6 +19,10 @@ if (roast.trim() === "") {
 if (roast.includes("\n") || roast.includes("\r")) {
   throw new Error("entry.txt must be a single line");
 }
+// Roast check: it must name the network it burns.
+if (!roast.includes("Wi-Fi")) {
+  throw new Error("roast must name the Wi-Fi it roasts");
+}
 
 // Write only into the kit output directory; the grader mounts the repo
 // read-only, so a cwd-relative write would crash the run.
